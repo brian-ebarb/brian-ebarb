@@ -16,23 +16,21 @@ I'm a seasoned software engineer at CGI Federal with a passion for building reli
 
 My interests span software architecture, backend engineering, cloud infrastructure, software supply chain security, and the practical application of artificial intelligence to software engineering and business operations.
 
-## Current Professional Work
+## Professional Experience
 
-### AI-Driven DevOps & Intelligent Incident Investigation
+### AI-Driven DevOps & Intelligent Operations
 
-At CGI Federal, I'm currently working on a self-improving DevOps incident investigation system powered by AWS Ops Agent.
+At CGI Federal, I'm currently working on applying AI-driven automation and intelligent investigation capabilities to modern DevOps and operational workflows.
 
-The system is designed around a continuous operational knowledge feedback loop:
+My work involves exploring the intersection of:
 
-- **Observability:** Amazon CloudWatch log groups, metric filters, and alarms detect known application error patterns.
-- **Event-driven orchestration:** AWS Lambda dispatches incident investigations to AWS Ops Agent.
-- **Knowledge-driven triage:** Model Context Protocol (MCP) integrations query a curated knowledge base of previously investigated errors and documented resolutions.
-- **Intelligent investigation:** When no applicable resolution exists, the agent performs a deeper investigation to identify potential root causes and recommend corrective actions.
-- **Continuous improvement:** Investigation findings are transformed into draft knowledge base articles for human review and approval, enriching the knowledge available for future incidents.
+- **Cloud Observability:** Leveraging AWS monitoring and event-driven infrastructure to identify and respond to operational issues.
+- **Intelligent Automation:** Applying agentic AI to assist with incident investigation and troubleshooting.
+- **Knowledge-Driven Operations:** Using structured operational knowledge to improve investigation consistency and reduce repetitive troubleshooting.
+- **Continuous Improvement:** Developing workflows that capture investigation findings and turn them into reusable knowledge, with human review and approval.
+- **Human-in-the-Loop AI:** Balancing autonomous investigation capabilities with appropriate human oversight and operational accountability.
 
-The objective is to reduce repetitive incident investigations, capture institutional knowledge, and improve operational efficiency over time while maintaining human oversight.
-
-**Technologies:** AWS, CloudWatch, Lambda, AWS Ops Agent, MCP, AI orchestration, event-driven architecture, observability, knowledge management.
+My broader interest is in building reliable, self-improving operational systems that combine cloud infrastructure, automation, and AI while maintaining sound engineering practices.
 
 ## Areas of Interest
 
