@@ -1,9 +1,16 @@
 
-<img align="right" src="https://avatars.githubusercontent.com/u/116963850?v=4" width="150" alt="Brian Ebarb" />
+<p align="center">
+  <img src="https://avatars.githubusercontent.com/u/116963850?v=4"
+       width="140"
+       alt="Brian Ebarb" />
+</p>
 
-# Brian Ebarb
+<h1 align="center">Brian Ebarb</h1>
 
-**Senior Software Engineer | Systems Architecture | DevOps | AI Infrastructure**
+<p align="center">
+  <strong>Senior Software Engineer | Systems Architecture | DevOps | AI Infrastructure</strong>
+</p>
+
 
 I'm a seasoned software engineer at CGI Federal with a passion for building reliable, maintainable systems that solve real-world problems.
 
